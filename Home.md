@@ -1,4 +1,4 @@
-Welcome to the Node-Verificator wiki!
+# Welcome to the Node-Verificator wiki!
 
 This repository contains Node-Verificator's source code written in C++. 
 
