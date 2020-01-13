@@ -1,5 +1,5 @@
-Для установки Node-Verificator предварительно вам понадобится файл `verf.cfg`
-Необходимо создать его самостоятельно, по следующему образцу:
+To install Node-Verificator, you need to have `verf.cfg`. 
+Please create this file using the following example:
 ```
 {
   "network": "net-main",
@@ -14,19 +14,19 @@
   ]
 }
 ```
-При этом в поле "key" надо вставить ваш приватный ключ закодированный base16. 
-Для этого выполните команду:
+Please note: you need to enter your private key encoded base 16 in the “key” field. 
+To do it, run the command: 
 ```
 openssl ec -in test.pem -outform DER | xxd -p
 ```
-где `test.pem` замените на имя файла с вашим приватным ключом. Результат выполнения данной команды необходимо вставить в файл в строку 
+where `test.pem` must be replaced by the file name containing your private key. Enter the resulted data in the following string:
 ```
 "key": "0x30770.................................................."
 ``` 
-заменив значение "0x30770......................" на свое.
-Подробнее о кодировании вы можете прочитать в [статье](https://developers.metahash.org/hc/en-us/articles/360003167873-Metahash-key-encryption).
+where `"0x30770......................"` must be replaced by your value. 
+For more details about encryption, please read the [article](https://developers.metahash.org/hc/en-us/articles/360003167873-Metahash-key-encryption).
 
-Далее для установки Node-Verificator вам необходимо выполнить следующую последовательность команд:
+The next step to install Node-Verificator is running the commands:
 ```
 git clone https://github.com/metahashorg/Node-Verificator.git
 cd Node-Verificator
@@ -37,4 +37,4 @@ make
 cd bin
 ./verf_service verf.cfg
 ```
-После выполнения всех команд Node-Verificator будет запущен.
+After running these commands, Node-Verificator will be launched.
