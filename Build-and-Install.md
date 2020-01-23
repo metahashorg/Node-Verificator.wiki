@@ -35,6 +35,6 @@ cd build
 cmake ..
 make
 cd bin
-./verf_service verf.cfg
+./verf_service ./verf.cfg
 ```
 After running these commands, Node-Verificator will be launched.
