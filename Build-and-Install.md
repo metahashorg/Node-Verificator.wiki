@@ -7,7 +7,7 @@ Please create this file using the following example:
   "port": 9999,
   "cores": [
     {
-      "network": "net-main",
+      "address": "0x00fca67778165988703a302c1dfc34fd6036e209a20666969e",
       "host": "31.172.81.114",
       "port": 9999
     }
